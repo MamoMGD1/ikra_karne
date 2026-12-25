@@ -9,5 +9,3 @@ def gecti_mi(notlar, ortalama, devamsizlik):
 			return False
 
 	return True
-
-print(gecti_mi([100,90,80], 50, 2))
